@@ -74,7 +74,7 @@ python -m pytest -q
 python -m build
 ```
 
-The build produces a wheel and source distribution in `dist/`. Install the wheel with pip inside a virtual environment. For example, run `python -m pip install 'dist/webcamtuner-1.0.0-py3-none-any.whl[preview]'`. The source ZIP also includes desktop integration scripts and screenshots. The wheel requires system v4l-utils for hardware operation.
+The build produces a wheel and source distribution in `dist/`. Install the wheel with pip inside a virtual environment. For example, run `python -m pip install 'dist/webcamtuner-1.0.1-py3-none-any.whl[preview]'`. The source ZIP also includes desktop integration scripts and screenshots. The wheel requires system v4l-utils for hardware operation.
 
 The backend uses argument arrays and a single worker queue. It rechecks device identity before writes, applies auto modes before dependent controls and reads back the result. Demo and test backends need no physical camera. The test suite uses Qt's offscreen platform, mocked devices and a temporary command-line fixture.
 

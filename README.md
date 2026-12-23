@@ -2,7 +2,8 @@
 
 A native Qt 6 control panel for Linux webcams. Change the physical camera's V4L2 settings while a browser or meeting app uses its stream. The camera and driver determine which changes are available during capture.
 
-![Demo mode on X11 with a synthetic test pattern](screenshots/demo.png)
+![Demo mode on X11 with a synthetic test pattern](screenshots/webcamtuner-lens-demo.png)
+
 Camera lens vector icon by DinosoftLabs. [Flaticon](https://www.flaticon.com/free-icon/camera-lens_3515521)
 
 ## Install on Pop!_OS or Ubuntu
@@ -40,7 +41,7 @@ If the archive extractor dropped executable permissions, run `bash install.sh`. 
 - The curved arrow resets one control. **Reset all** asks for confirmation. **Undo** reverses the latest adjustment for the current selection. **Restore original** recalls writable values from the first successful read of that camera this session, before automatic restoration.
 - Tray actions are available when enabled and supported by the desktop. Minimize to hide to tray. Closing the window quits. Start on login uses the XDG autostart directory.
 
-![Compact controls](screenshots/compact.png)
+![Compact controls](screenshots/webcamtuner-lens-compact.png)
 
 ### Preview and privacy
 

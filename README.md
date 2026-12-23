@@ -3,6 +3,7 @@
 A native Qt 6 control panel for Linux webcams. Change the physical camera's V4L2 settings while a browser or meeting app uses its stream. The camera and driver determine which changes are available during capture.
 
 ![Demo mode on X11 with a synthetic test pattern](screenshots/demo.png)
+Camera lens vector icon by DinosoftLabs. [Flaticon](https://www.flaticon.com/free-icon/camera-lens_3515521)
 
 ## Install on Pop!_OS or Ubuntu
 

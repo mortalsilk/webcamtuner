@@ -1,0 +1,34 @@
+QWidget { background: @BG; color:@FG; font-family:"DejaVu Sans"; font-size:13px; }
+QFrame#card, QFrame#card QWidget { background:@CARD; }
+QFrame#card { border-radius:14px; }
+QLabel#brand { font-size:21px;font-weight:700; }
+QLabel#section { font-size:11px; font-weight:700; letter-spacing:1.6px;color:@BLUE; padding:4px 0 7px; }
+QLabel#limit { font-size:10px;color:@MUTED; }
+QLabel#muted,QLabel#empty { color:@MUTED; padding:2px; }
+QLabel#view { background:#0b0e13;color:#97a6bc; border-radius:13px; padding:0; }
+QPushButton, QComboBox, QLineEdit, QFrame#card QComboBox, QFrame#card QAbstractSpinBox, QMenu { background:@BTN; border:1px solid @HOVER; border-radius:7px; padding:7px 10px; }
+QFrame#card QAbstractSpinBox { padding:5px 2px; }
+QFrame#card QAbstractSpinBox QLineEdit { background:transparent; padding:0;border:0; }
+QPushButton:hover, QComboBox:hover,QFrame#card QPushButton:hover,QMenu::item:selected,QPushButton:checked {background:@HOVER;}
+QPushButton#primary {background:#3476da; color:white; font-weight:bold; border-color:#478bf2;}
+QPushButton#primary:hover {background:#4586ea;}
+QPushButton#quiet {background:transparent; border:none; padding:5px;}
+QPushButton:disabled,QLabel:disabled,QAbstractSpinBox:disabled,QComboBox:disabled,QFrame#card QLineEdit:disabled {color:#738095;}
+QPushButton:focus,QComboBox:focus,QFrame#card QAbstractSpinBox:focus {border:1px solid @BLUE;}
+QComboBox {padding-right:24px;}
+QComboBox::drop-down {border:0;width:22px;}
+QComboBox QAbstractItemView {background:@BTN;selection-background-color:#3269b8;selection-color:white; padding:4px;}
+QMenu::item {padding:7px 22px 7px 8px;}
+QSlider::groove:horizontal {height:5px;background:@TRACK; border-radius:2px;}
+QSlider::sub-page:horizontal {background:#438bf4;border-radius:2px;}
+QSlider::handle:horizontal {width:14px; margin:-5px 0; background:@BLUE; border-radius:7px;}
+QSlider::handle:horizontal:hover {background:#5a9cff;}
+QSlider::sub-page:horizontal:disabled,QSlider::handle:horizontal:disabled {background:#637083;}
+QScrollBar:vertical {width:7px;background:transparent;}
+QScrollBar::handle:vertical {background:@TRACK;min-height:28px;border-radius:3px;}
+QScrollBar::add-line:vertical,QScrollBar::sub-line:vertical {height:0;}
+QScrollBar::add-page:vertical,QScrollBar::sub-page:vertical {background:transparent;}
+QCheckBox {spacing:7px;}
+QCheckBox::indicator {width:16px;height:16px;border:1px solid @TRACK;border-radius:5px;background:@BTN;}
+QCheckBox::indicator:checked {background:#3476da; border:2px solid @BLUE;}
+QComboBox::down-arrow {image:url(@ARROW);width:14px;height:14px;}

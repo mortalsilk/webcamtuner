@@ -1,0 +1,3 @@
+include install.sh uninstall.sh webcamtuner.desktop
+recursive-include screenshots *.png
+recursive-include tests *.py

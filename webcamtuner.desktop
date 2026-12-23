@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=webcamtuner
+Comment=Adjust your webcam's hardware settings
+Exec=webcamtuner
+Icon=webcamtuner
+Terminal=false
+Categories=Settings;HardwareSettings;
+Keywords=Camera;Webcam;V4L2;Exposure;Brightness;
+StartupNotify=true

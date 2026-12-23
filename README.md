@@ -23,16 +23,6 @@ If the archive extractor dropped executable permissions, run `bash install.sh`. 
 - Run `webcamtuner --minimized` to start minimized or `webcamtuner --version` to check the installed version.
 - To update, rerun the installer from a newer release. Close the app before running `./uninstall.sh`. Uninstall removes the private environment, launcher, autostart entry, icon and command. It keeps profiles, preferences and logs.
 
-## Use with Chrome, Firefox, OmeTV, Meet, Zoom or Discord
-
-1. Select the same physical camera in both applications. For a Logitech C270, choose the C270 entry by name. Device numbers can change after reconnection.
-2. Keep **Preview** off and start video in the other app. Choose **Controls only** to hide the preview panel.
-3. Move brightness or saturation while watching the browser's own video preview. Dragging sends coalesced updates every 75 ms and releasing sends the last value. You can also type a number and press Enter. The small tick marks the device default.
-4. Switch off automatic white balance to edit temperature. Choose a manual-compatible exposure mode to edit exposure time. The available modes and limits come from the driver. Expand **Advanced settings** for other supported controls.
-5. Choose **Save profile** and enter a name. Select it from the profile list to apply it later. Closing webcamtuner leaves the hardware settings in place. Cameras and other programs can still change them.
-
-**Refresh** beside the camera selector rescans devices and reads current values. A browser may reset settings when it opens a stream. In that case, reapply the profile after the stream starts. Some drivers block control access during capture. webcamtuner cannot override exclusive access or alter a browser's own effects.
-
 ### Profiles and recovery
 
 - Presets adjust controls relative to reported defaults and ranges. Try one, fine-tune the sliders and save the result under your own name. Warm and Cool use manual white balance when available.
@@ -80,4 +70,4 @@ The build produces a wheel and source distribution in `dist/`. Install the wheel
 
 The backend uses argument arrays and a single worker queue. It rechecks device identity before writes, applies auto modes before dependent controls and reads back the result. Demo and test backends need no physical camera. The test suite uses Qt's offscreen platform, mocked devices and a temporary command-line fixture.
 
-For a hardware acceptance test, repeat the browser steps, verify values with the read command, save and reload a profile, reconnect the camera, and check that quitting leaves the current settings unchanged. Test reconnect restoration first with the option off, then with it enabled.
+For a hardware acceptance test, adjust a camera control during a browser video session, verify the value with the read command, save and reload a profile, reconnect the camera, and check that quitting leaves the current settings unchanged. Test reconnect restoration first with the option off, then with it enabled.
